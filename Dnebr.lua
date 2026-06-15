@@ -5,7 +5,7 @@ local character = player.Character or player.CharacterAdded:Wait()
 local humanoid = character:WaitForChild("Humanoid")
 local root = character:WaitForChild("HumanoidRootPart")
 
-local SHRINK_SCALE = 1/6   -- ← Изменено на уменьшение в 6 раз
+local SHRINK_SCALE = 1/10   -- ← Изменено на уменьшение в 6 раз
 local ENABLED = false
 local connection = nil
 local originalSizes = {}
